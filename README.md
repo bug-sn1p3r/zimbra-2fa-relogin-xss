@@ -146,20 +146,7 @@ grep -Ei 'zrememberme=[^&]*(%3[cCeE]|%22|onerror|onload|<script|<svg|<img)' acce
 
 ---
 
-## 6. Divulgación
-
-| Fecha | Evento |
-|---|---|
-| — | Hallazgo durante evaluación autorizada |
-| — | Reporte enviado a Synacor/Zimbra *(completar)* |
-| — | CVE-2026-93638 asignado |
-| — | Publicación de este advisory |
-
-Se recomienda no publicar PoC funcional hasta que el vendor publique el fix o transcurran los plazos habituales de divulgación coordinada (90 días).
-
----
-
-## 7. Referencias
+## 6. Referencias
 
 - [CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')](https://cwe.mitre.org/data/definitions/79.html)
 - [OWASP — Cross Site Scripting Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)
@@ -168,7 +155,7 @@ Se recomienda no publicar PoC funcional hasta que el vendor publique el fix o tr
 
 ---
 
-## 8. Disclaimer
+## 7. Disclaimer
 
 Este material se publica con fines de investigación de seguridad, divulgación responsable, evaluación autorizada y defensa. El uso de estas técnicas contra sistemas sin autorización escrita del propietario es ilegal. El autor no se responsabiliza del mal uso.
 
