@@ -1,4 +1,4 @@
-# Zimbra Collaboration Suite — XSS reflejado pre-autenticación en `zrememberme` (2FA relogin)
+# CVE-2026-93638 — Zimbra Collaboration Suite: XSS reflejado pre-autenticación en `zrememberme` (2FA relogin)
 
 ![Severity](https://img.shields.io/badge/CVSS%20v3.1-6.1%20Medium-orange)
 ![CWE](https://img.shields.io/badge/CWE--79-XSS-red)
@@ -17,7 +17,7 @@ PoC y advisory de un **Cross-Site Scripting reflejado (CWE-79)** en la pantalla 
 | Componente | Vista de error de login — rama `loginErrorCode=account.TWO_FACTOR_AUTH_FAILED` |
 | Tipo | Cross-Site Scripting reflejado (XSS) |
 | CWE | [CWE-79](https://cwe.mitre.org/data/definitions/79.html) — Improper Neutralization of Input During Web Page Generation |
-| CVE | **Pendiente de asignación** |
+| CVE | **CVE-2026-93638** |
 | CVSS v3.1 | `6.1` — `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N` |
 | Severidad | Media |
 | Autenticación requerida | No |
@@ -152,7 +152,7 @@ grep -Ei 'zrememberme=[^&]*(%3[cCeE]|%22|onerror|onload|<script|<svg|<img)' acce
 |---|---|
 | — | Hallazgo durante evaluación autorizada |
 | — | Reporte enviado a Synacor/Zimbra *(completar)* |
-| — | CVE solicitado *(completar)* |
+| — | CVE-2026-93638 asignado |
 | — | Publicación de este advisory |
 
 Se recomienda no publicar PoC funcional hasta que el vendor publique el fix o transcurran los plazos habituales de divulgación coordinada (90 días).
