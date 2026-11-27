@@ -1,6 +1,0 @@
-# artefactos locales del laboratorio
-*.pyc
-__pycache__/
-.evidence/
-out/
-*.log
